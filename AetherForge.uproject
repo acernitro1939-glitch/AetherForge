@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "",
+  "Description": "AetherForge action-adventure project",
+  "Modules": [
+    {
+      "Name": "AetherForge",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
