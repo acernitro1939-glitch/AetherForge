@@ -14,3 +14,7 @@ The project is currently in active development. We are refining core mechanics, 
 
 Contributions
 Open to feedback and collaboration. PRs addressing bug fixes or technical improvements are welcome.
+ AetherForge
+
+ Overview
+An action-adventure game prototype built with Unreal Engine and Blender. Our focus is on delivering fluid combat mechanics, environmental storytelling, and deep player engagement through reactive AI and detailed world-building.
